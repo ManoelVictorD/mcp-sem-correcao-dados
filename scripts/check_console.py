@@ -59,7 +59,7 @@ def main() -> int:
                 )
                 pagina.wait_for_timeout(500)
                 if pagina.locator("#vazio").is_hidden():
-                    problemas.append(f"{nome}: estado vazio nao apareceu")
+                    problemas.append(f"{nome}: estado vazio nao apareceu (linhas={pagina.locator(chr(35)+'corpo-tabela tr').count()})")
                 pagina.close()
             navegador.close()
     finally:
