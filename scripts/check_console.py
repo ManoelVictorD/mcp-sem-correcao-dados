@@ -47,11 +47,11 @@ def main() -> int:
                     ),
                 )
                 pagina.goto(base + "/", wait_until="networkidle")
-                pagina.fill("#busca", "DEMO-019")
+                pagina.fill("#busca", "CENARIO-008")
                 pagina.wait_for_timeout(120)
                 linhas = pagina.locator("#corpo-tabela tr").count()
                 if linhas != 1:
-                    problemas.append(f"{nome}: busca DEMO-019 rendeu {linhas} linhas")
+                    problemas.append(f"{nome}: busca CENARIO-008 rendeu {linhas} linhas")
                 pagina.fill("#busca", "sem-resultado-xyz")
                 pagina.wait_for_timeout(120)
                 if pagina.locator("#vazio").is_hidden():
