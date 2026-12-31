@@ -1,0 +1,9 @@
+{
+ "projeto": "mcp-sem-correcao-dados",
+ "arquetipo": "fila-de-correcao-com-abas-e-serie-de-espera",
+ "paleta": ["#f3efe4", "#221c14", "#7a2e1d", "#b7791f", "#315c46"],
+ "tipografia": "Georgia serifada nos titulos e numeros + Verdana no texto",
+ "layout": "cabecalho de fila de correcao, segmentacoes cruzando KPIs graficos e tabela, quatro abas com narrativa, serie de espera e drill-down",
+ "movimento": "barras de exposicao com movimento reduzido respeitado",
+ "anti_referencias": ["grade generica de cartoes", "paleta de projeto irmao", "numero sem fonte", "severidade inventada"]
+}

@@ -1,0 +1,378 @@
+{
+  "cross_check": "duckdb_e_polars_conferem",
+  "demonstracao": {
+    "cenarios": 36,
+    "cenarios_sem_correcao": 16,
+    "dias_espera_total": 627,
+    "origem": "demonstracao_sintetica",
+    "por_categoria": [
+      {
+        "categoria": "agente",
+        "cenarios": 12,
+        "dias_espera_total": 209,
+        "indice_medio": 45.66,
+        "sem_correcao": 4
+      },
+      {
+        "categoria": "cliente_mcp",
+        "cenarios": 12,
+        "dias_espera_total": 224,
+        "indice_medio": 50.32,
+        "sem_correcao": 8
+      },
+      {
+        "categoria": "servidor_mcp",
+        "cenarios": 12,
+        "dias_espera_total": 194,
+        "indice_medio": 42.88,
+        "sem_correcao": 4
+      }
+    ],
+    "por_classe": [
+      {
+        "cenarios": 7,
+        "classe_espera": "duas_semanas",
+        "dias_espera": 133
+      },
+      {
+        "cenarios": 9,
+        "classe_espera": "longa",
+        "dias_espera": 360
+      },
+      {
+        "cenarios": 7,
+        "classe_espera": "recente",
+        "dias_espera": 13
+      },
+      {
+        "cenarios": 13,
+        "classe_espera": "uma_semana",
+        "dias_espera": 121
+      }
+    ],
+    "por_status": [
+      {
+        "cenarios": 20,
+        "status": "com_correcao"
+      },
+      {
+        "cenarios": 16,
+        "status": "sem_correcao"
+      }
+    ],
+    "semente": 20261226,
+    "topo_ranking": [
+      {
+        "categoria": "agente",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-008",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "intensa",
+        "indice_exposicao": 92.5,
+        "origem": "demonstracao_sintetica",
+        "posicao": 1,
+        "produto": "Cenario demonstrativo 008",
+        "severidade": "alta",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "cliente_mcp",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-009",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "intensa",
+        "indice_exposicao": 92.5,
+        "origem": "demonstracao_sintetica",
+        "posicao": 2,
+        "produto": "Cenario demonstrativo 009",
+        "severidade": "alta",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "cliente_mcp",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-030",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "intensa",
+        "indice_exposicao": 92.5,
+        "origem": "demonstracao_sintetica",
+        "posicao": 3,
+        "produto": "Cenario demonstrativo 030",
+        "severidade": "alta",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "servidor_mcp",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-022",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "intensa",
+        "indice_exposicao": 85.0,
+        "origem": "demonstracao_sintetica",
+        "posicao": 4,
+        "produto": "Cenario demonstrativo 022",
+        "severidade": "media",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "cliente_mcp",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-018",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "elevada",
+        "indice_exposicao": 70.0,
+        "origem": "demonstracao_sintetica",
+        "posicao": 5,
+        "produto": "Cenario demonstrativo 018",
+        "severidade": "media",
+        "status": "com_correcao",
+        "versao_corrigida": "declarada_no_cenario",
+        "vetor": null
+      },
+      {
+        "categoria": "agente",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-020",
+        "dados_faltantes": 1,
+        "dias_espera": 30,
+        "faixa": "elevada",
+        "indice_exposicao": 66.67,
+        "origem": "demonstracao_sintetica",
+        "posicao": 6,
+        "produto": "Cenario demonstrativo 020",
+        "severidade": "critica",
+        "status": "com_correcao",
+        "versao_corrigida": "declarada_no_cenario",
+        "vetor": null
+      },
+      {
+        "categoria": "agente",
+        "classe_espera": "duas_semanas",
+        "codigo": "CENARIO-002",
+        "dados_faltantes": 1,
+        "dias_espera": 21,
+        "faixa": "elevada",
+        "indice_exposicao": 63.17,
+        "origem": "demonstracao_sintetica",
+        "posicao": 7,
+        "produto": "Cenario demonstrativo 002",
+        "severidade": "alta",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "servidor_mcp",
+        "classe_espera": "duas_semanas",
+        "codigo": "CENARIO-034",
+        "dados_faltantes": 1,
+        "dias_espera": 21,
+        "faixa": "elevada",
+        "indice_exposicao": 63.17,
+        "origem": "demonstracao_sintetica",
+        "posicao": 8,
+        "produto": "Cenario demonstrativo 034",
+        "severidade": "alta",
+        "status": "sem_correcao",
+        "versao_corrigida": null,
+        "vetor": null
+      },
+      {
+        "categoria": "servidor_mcp",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-007",
+        "dados_faltantes": 1,
+        "dias_espera": 45,
+        "faixa": "elevada",
+        "indice_exposicao": 62.5,
+        "origem": "demonstracao_sintetica",
+        "posicao": 9,
+        "produto": "Cenario demonstrativo 007",
+        "severidade": "baixa",
+        "status": "com_correcao",
+        "versao_corrigida": "declarada_no_cenario",
+        "vetor": null
+      },
+      {
+        "categoria": "agente",
+        "classe_espera": "longa",
+        "codigo": "CENARIO-005",
+        "dados_faltantes": 1,
+        "dias_espera": 30,
+        "faixa": "elevada",
+        "indice_exposicao": 59.17,
+        "origem": "demonstracao_sintetica",
+        "posicao": 10,
+        "produto": "Cenario demonstrativo 005",
+        "severidade": "alta",
+        "status": "com_correcao",
+        "versao_corrigida": "declarada_no_cenario",
+        "vetor": null
+      }
+    ]
+  },
+  "derivados": {
+    "nota": "Tres de seis produtos sem versao corrigida na coleta de 31/12/2026, dez dias apos a publicacao de 21/12/2026. Severidade, vetor e versao corrigida nao publicados no recorte ficam null.",
+    "participacao_sem_correcao_pct": 50.0
+  },
+  "fontes": [
+    {
+      "data": "2026-12-21",
+      "descricao": "NVD publicou CVEs de seis produtos MCP e agentes, tres sem versao corrigida na coleta: Continue CLI, cli-mcp-server e mcp-python-interpreter.",
+      "nome": "NVD, registros reunidos na analise de mercado de 24/12/2026"
+    }
+  ],
+  "nomeados": [
+    {
+      "categoria": "servidor_mcp",
+      "classe_espera": "uma_semana",
+      "codigo": "cli-mcp-server",
+      "dados_faltantes": 3,
+      "dias_espera": 10,
+      "faixa": "elevada",
+      "indice_exposicao": 70.0,
+      "origem": "recorte_publicado",
+      "posicao": 1,
+      "produto": "cli-mcp-server",
+      "severidade": null,
+      "status": "sem_correcao",
+      "versao_corrigida": null,
+      "vetor": null
+    },
+    {
+      "categoria": "agente",
+      "classe_espera": "uma_semana",
+      "codigo": "continue-cli",
+      "dados_faltantes": 3,
+      "dias_espera": 10,
+      "faixa": "elevada",
+      "indice_exposicao": 70.0,
+      "origem": "recorte_publicado",
+      "posicao": 2,
+      "produto": "Continue CLI",
+      "severidade": null,
+      "status": "sem_correcao",
+      "versao_corrigida": null,
+      "vetor": null
+    },
+    {
+      "categoria": "servidor_mcp",
+      "classe_espera": "uma_semana",
+      "codigo": "mcp-python-interpreter",
+      "dados_faltantes": 3,
+      "dias_espera": 10,
+      "faixa": "elevada",
+      "indice_exposicao": 70.0,
+      "origem": "recorte_publicado",
+      "posicao": 3,
+      "produto": "mcp-python-interpreter",
+      "severidade": null,
+      "status": "sem_correcao",
+      "versao_corrigida": null,
+      "vetor": null
+    }
+  ],
+  "publicados": {
+    "dias_ate_coleta": 10.0,
+    "produtos_nomeados": 3.0,
+    "produtos_sem_correcao": 3.0,
+    "produtos_total": 6.0
+  },
+  "recorte_declarado": "Seis produtos, tres sem correcao nomeados, severidade vetor e versao corrigida nao publicados no recorte coletado. Cenarios sinteticos rotulados provam distribuicao e ranking sem inventar fato de produto real.",
+  "recortes": [
+    {
+      "data_fonte": "2026-12-21",
+      "descricao": "Produtos MCP e agentes com CVEs publicados pela NVD",
+      "fonte": "NVD reunido na analise de mercado de 24/12/2026",
+      "observacao": "Seis produtos no recorte",
+      "recorte": "produtos_total",
+      "status": "publicado",
+      "unidade": "produtos",
+      "valor": "6"
+    },
+    {
+      "data_fonte": "2026-12-21",
+      "descricao": "Produtos sem versao corrigida na coleta",
+      "fonte": "NVD reunido na analise de mercado de 24/12/2026",
+      "observacao": "Continue CLI cli-mcp-server e mcp-python-interpreter nomeados",
+      "recorte": "produtos_sem_correcao",
+      "status": "publicado",
+      "unidade": "produtos",
+      "valor": "3"
+    },
+    {
+      "data_fonte": "2026-12-24",
+      "descricao": "Produtos sem correcao nomeados no recorte",
+      "fonte": "Analise de mercado de 24/12/2026",
+      "observacao": "Nomes publicados no recorte",
+      "recorte": "produtos_nomeados",
+      "status": "publicado",
+      "unidade": "produtos",
+      "valor": "3"
+    },
+    {
+      "data_fonte": "2026-12-31",
+      "descricao": "Dias da publicacao em 21/12 ate a coleta em 31/12/2026",
+      "fonte": "Calculo sobre datas publicadas",
+      "observacao": "Derivado de datas com fonte",
+      "recorte": "dias_ate_coleta",
+      "status": "publicado",
+      "unidade": "dias",
+      "valor": "10"
+    },
+    {
+      "data_fonte": "2026-12-21",
+      "descricao": "Severidade de cada CVE",
+      "fonte": "NVD reunido na analise de 24/12/2026",
+      "observacao": "Nao publicada no recorte coletado nunca inventada",
+      "recorte": "severidade",
+      "status": "nao_publicado",
+      "unidade": "qualitativo",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-21",
+      "descricao": "Vetor de cada CVE",
+      "fonte": "NVD reunido na analise de 24/12/2026",
+      "observacao": "Nao publicado no recorte coletado",
+      "recorte": "vetor",
+      "status": "nao_publicado",
+      "unidade": "qualitativo",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-21",
+      "descricao": "Versao corrigida dos tres nomeados",
+      "fonte": "NVD reunido na analise de 24/12/2026",
+      "observacao": "Sem versao corrigida na coleta",
+      "recorte": "versao_corrigida",
+      "status": "nao_publicado",
+      "unidade": "qualitativo",
+      "valor": ""
+    },
+    {
+      "data_fonte": "2026-12-24",
+      "descricao": "Nomes dos outros tres produtos",
+      "fonte": "Analise de mercado de 24/12/2026",
+      "observacao": "Nao nomeados no recorte coletado",
+      "recorte": "outros_produtos",
+      "status": "aguardando_microdado",
+      "unidade": "produtos",
+      "valor": ""
+    }
+  ],
+  "validade_ate": "2027-02-28"
+}

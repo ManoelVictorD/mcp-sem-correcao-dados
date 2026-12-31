@@ -1,0 +1,9 @@
+recorte,descricao,valor,unidade,status,fonte,data_fonte,observacao
+produtos_total,Produtos MCP e agentes com CVEs publicados pela NVD,6,produtos,publicado,NVD reunido na analise de mercado de 24/12/2026,2026-12-21,Seis produtos no recorte
+produtos_sem_correcao,Produtos sem versao corrigida na coleta,3,produtos,publicado,NVD reunido na analise de mercado de 24/12/2026,2026-12-21,Continue CLI cli-mcp-server e mcp-python-interpreter nomeados
+produtos_nomeados,Produtos sem correcao nomeados no recorte,3,produtos,publicado,Analise de mercado de 24/12/2026,2026-12-24,Nomes publicados no recorte
+dias_ate_coleta,Dias da publicacao em 21/12 ate a coleta em 31/12/2026,10,dias,publicado,Calculo sobre datas publicadas,2026-12-31,Derivado de datas com fonte
+severidade,Severidade de cada CVE,,qualitativo,nao_publicado,NVD reunido na analise de 24/12/2026,2026-12-21,Nao publicada no recorte coletado nunca inventada
+vetor,Vetor de cada CVE,,qualitativo,nao_publicado,NVD reunido na analise de 24/12/2026,2026-12-21,Nao publicado no recorte coletado
+versao_corrigida,Versao corrigida dos tres nomeados,,qualitativo,nao_publicado,NVD reunido na analise de 24/12/2026,2026-12-21,Sem versao corrigida na coleta
+outros_produtos,Nomes dos outros tres produtos,,produtos,aguardando_microdado,Analise de mercado de 24/12/2026,2026-12-24,Nao nomeados no recorte coletado

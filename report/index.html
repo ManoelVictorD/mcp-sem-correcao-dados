@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>MCP Sem Correcao em Dados: relatorio</title>
+<style>
+body{font-family:Verdana,Geneva,sans-serif;background:#f3efe4;color:#221c14;margin:0;padding:2rem 1rem}
+main{max-width:64rem;margin:0 auto}h1{color:#7a2e1d;font-size:2.2rem}
+table{border-collapse:collapse;width:100%;background:#ffffff;margin:1rem 0}
+th,td{border:1px solid #c9b896;padding:.5rem;text-align:left}
+.aviso{border-left:.4rem solid #b7791f;padding:.5rem 1rem;background:#ffffff}
+</style>
+</head>
+<body>
+<main>
+<h1>Seis produtos, tres sem correcao</h1>
+<p>Em 21/12/2026 a NVD publicou CVEs de <strong>6 produtos</strong>
+MCP e agentes. Na coleta de 31/12/2026, dez dias depois,
+<strong>3 seguiam sem versao corrigida</strong>:
+Continue CLI, cli-mcp-server e mcp-python-interpreter. Isso e
+50,0% do recorte.</p>
+<p class="aviso">Severidade, vetor e versao corrigida nao foram publicados
+no recorte coletado: aparecem como nao publicado, nunca inventados.
+Cenarios sinteticos rotulados no dashboard provam distribuicao e ranking.</p>
+<h2>Produtos nomeados sem correcao</h2>
+<table><thead><tr><th>Produto</th><th>Categoria</th><th>Dias ate a coleta</th>
+<th>Severidade</th><th>Vetor</th><th>Versao corrigida</th></tr></thead>
+<tbody><tr><td>cli-mcp-server</td><td>servidor_mcp</td><td>10</td><td>nao publicado</td><td>nao publicado</td><td>sem versao corrigida na coleta</td></tr><tr><td>Continue CLI</td><td>agente</td><td>10</td><td>nao publicado</td><td>nao publicado</td><td>sem versao corrigida na coleta</td></tr><tr><td>mcp-python-interpreter</td><td>servidor_mcp</td><td>10</td><td>nao publicado</td><td>nao publicado</td><td>sem versao corrigida na coleta</td></tr></tbody></table>
+<h2>Recortes declarados</h2>
+<table><thead><tr><th>Recorte</th><th>Valor</th><th>Status</th><th>Fonte e data</th></tr></thead>
+<tbody><tr><td>Produtos MCP e agentes com CVEs publicados pela NVD</td><td>6</td><td>publicado</td><td>NVD reunido na analise de mercado de 24/12/2026, 2026-12-21</td></tr><tr><td>Produtos sem versao corrigida na coleta</td><td>3</td><td>publicado</td><td>NVD reunido na analise de mercado de 24/12/2026, 2026-12-21</td></tr><tr><td>Produtos sem correcao nomeados no recorte</td><td>3</td><td>publicado</td><td>Analise de mercado de 24/12/2026, 2026-12-24</td></tr><tr><td>Dias da publicacao em 21/12 ate a coleta em 31/12/2026</td><td>10</td><td>publicado</td><td>Calculo sobre datas publicadas, 2026-12-31</td></tr><tr><td>Severidade de cada CVE</td><td>nao publicado</td><td>nao_publicado</td><td>NVD reunido na analise de 24/12/2026, 2026-12-21</td></tr><tr><td>Vetor de cada CVE</td><td>nao publicado</td><td>nao_publicado</td><td>NVD reunido na analise de 24/12/2026, 2026-12-21</td></tr><tr><td>Versao corrigida dos tres nomeados</td><td>nao publicado</td><td>nao_publicado</td><td>NVD reunido na analise de 24/12/2026, 2026-12-21</td></tr><tr><td>Nomes dos outros tres produtos</td><td>nao publicado</td><td>aguardando_microdado</td><td>Analise de mercado de 24/12/2026, 2026-12-24</td></tr></tbody></table>
+<p>Recorte valido ate 2027-02-28. Pipeline
+reproduzivel com DuckDB e Polars conferindo os mesmos agregados.</p>
+</main>
+</body>
+</html>

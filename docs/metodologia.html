@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Metodologia do dashboard MCP Sem Correcao em Dados, com fonte e data por numero.">
+<title>Metodologia · MCP Sem Correcao em Dados</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1>Metodologia</h1>
+<p>Seis produtos MCP e agentes tiveram CVEs publicados pela NVD em
+21/12/2026. Tres seguiam sem versao corrigida na coleta de 31/12/2026,
+dez dias depois, metade do recorte.</p>
+<ol>
+<li>Nao publicado nao e zero: severidade, vetor e versao corrigida
+ausentes ficam null e declarados.</li>
+<li>DuckDB e Polars calculam os mesmos agregados por categoria, classe
+de espera e status; divergencia reprova a construcao.</li>
+<li>Cenarios sinteticos deterministicos, com semente declarada, provam
+distribuicao, ranking e filtros sem inventar fato de produto real.</li>
+<li>Indice de exposicao com pesos declarados: espera 55, severidade 30,
+sem correcao 15. E premissa de ordenacao, nao medida de risco real.</li>
+<li>Frescor com validade ate 28/02/2027; vencido, o pipeline falha alto
+pedindo nova coleta nos registros da NVD.</li>
+</ol>
+<p><a href="index.html">Voltar ao dashboard</a></p>
+</main>
+</body>
+</html>
