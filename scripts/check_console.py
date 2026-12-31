@@ -47,6 +47,7 @@ def main() -> int:
                     ),
                 )
                 pagina.goto(base + "/", wait_until="networkidle")
+                pagina.click('[data-aba="tabela"]')
                 pagina.fill("#busca", "CENARIO-008")
                 pagina.wait_for_timeout(500)
                 linhas = pagina.locator("#corpo-tabela tr").count()
