@@ -52,7 +52,11 @@ def main() -> int:
                 linhas = pagina.locator("#corpo-tabela tr").count()
                 if linhas != 1:
                     problemas.append(f"{nome}: busca CENARIO-008 rendeu {linhas} linhas")
-                pagina.fill("#busca", "sem-resultado-xyz")
+                pagina.evaluate(
+                    "() => { const b = document.getElementById('busca');"
+                    " b.value = 'sem-resultado-xyz';"
+                    " b.dispatchEvent(new Event('input', { bubbles: true })); }"
+                )
                 pagina.wait_for_timeout(500)
                 if pagina.locator("#vazio").is_hidden():
                     problemas.append(f"{nome}: estado vazio nao apareceu")
