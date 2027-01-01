@@ -13,4 +13,4 @@ jobs:
       - name: Painel responde 200 com o título esperado
         run: |
           corpo=$(curl -fsSL --max-time 30 https://manoelvictord.github.io/mcp-sem-correcao-dados/)
-          echo "$corpo" | grep -q "Tempestade de Dezembro em Dados"
+          echo "$corpo" | grep -q "MCP Sem Correcao em Dados: seis produtos, tres sem correcao"
